@@ -19,19 +19,18 @@
 ```python
 class Mashan:
     def __init__(self):
-        self.name       = "mashan"
-        self.role       = "Cybersecurity Engineer"
+        self.name       = "Mashan"
+        self.role       = "Security Engineer"
         self.location   = "🇮🇩 Indonesia"
         self.interests  = ["Pentesting", "OSINT", "Red Teaming", "Malware Analysis"]
-        self.currently  = "Building secure systems @ Private Company"
+        self.currently  = "Building secure systems @Private Company"
         self.ask_me     = True  # 💬 Anything — always happy to help!
 
     def daily_stack(self):
         return {
-            "🐧 OS":        ["Kali Linux", "Parrot OS", "Ubuntu"],
-            "🛡️ Pentest":   ["Burp Suite", "Metasploit", "Nmap", "Wireshark"],
-            "🔍 OSINT":     ["Maltego", "theHarvester", "SpiderFoot", "Sherlock"],
-            "☁️ Cloud":     ["AWS", "Docker", "Kubernetes"],
+            "🐧 OS":        ["Kali Linux", "Windows", "Ubuntu"],
+            "🛡️ Pentest":   ["All Tool"],
+            "☁️ Cloud":     ["Docker", "Kubernetes"],
             "💻 Languages": ["Python", "Bash", "JavaScript", "Go", "Rust"],
             "🗄️ Backend":   ["Node.js", "Express", "PostgreSQL", "MongoDB"],
         }
@@ -74,16 +73,6 @@ class Mashan:
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmashadi&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rmashadi&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 🏆 CTF & Badges
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rmashadi&theme=matrix&no-frame=true&column=7&margin-w=5" alt="Trophies" />
 
 </div>
 
