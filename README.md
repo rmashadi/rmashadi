@@ -1,71 +1,79 @@
 <div align="center">
 
-# Mashan
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d22,100:3fb950&height=210&section=header&text=Mashan&fontColor=e6edf3&fontSize=64&fontAlignY=38&desc=Security%20Engineer%20%C2%B7%20AppSec%20%C2%B7%20Mobile%20%C2%B7%20OSINT&descAlignY=60&descSize=17&animation=fadeIn" alt="header" width="100%" />
 
-**Security Engineer · Indonesia**<br>
-Application & mobile security, offensive tooling, and a bit of OSINT.<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=3FB950&center=true&vCenter=true&width=620&height=30&lines=%24+whoami+%E2%86%92+security+engineer+%40+Indonesia;%24+find+%2F+-name+%22bugs%22+%E2%80%94+before+attackers+do;%24+python3+routeroid.py+%E2%80%94+intercept+any+Android+app" alt="typing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=3FB950&center=true&vCenter=true&width=560&lines=Finding+what+breaks+before+attackers+do;Web+%26+API+%7C+Android+%7C+OSINT;Building+small+tools+that+save+time" alt="tagline" />
+<br>
 
-</div>
-
----
-
-## About
-
-I test web, API and mobile applications, then help teams fix what I find. I like building small, dependency-free tools
-to remove the boring parts of the job, and I write up findings so they are easy to reproduce and easy to fix.
-
-- 🔎 **Focus:** application security (OWASP Top 10, MASVS/MASTG), mobile pentesting, OSINT
-- 🛠️ **Currently:** tooling for Android traffic interception and Active Directory / cloud attack paths
-- 🤝 **Open to:** collaborating on OSINT tools, CTF challenges and security research
-- 💬 **Ask me about:** testing methodology, Burp/Frida workflows, writing useful security reports
-
-## Featured project
-
-**[routeroid](https://github.com/rmashadi/routeroid)** — route any Android app's HTTPS traffic to Burp Suite over USB,
-even for apps that ignore the system proxy (Flutter) and from any network. Interactive app picker, per-app redirect,
-automatic detection of internal hostnames, persistent proxy CA via Magisk. Python, standard library only.
-
-## Toolbox
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Frida](https://img.shields.io/badge/-Frida-B22222?style=flat-square)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Kali](https://img.shields.io/badge/-Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Followers](https://img.shields.io/github/followers/rmashadi?style=for-the-badge&logo=github&color=0f3d22&labelColor=0d1117)
+![routeroid](https://img.shields.io/github/v/tag/rmashadi/routeroid?style=for-the-badge&label=routeroid&color=0f3d22&labelColor=0d1117)
+![Profile views](https://komarev.com/ghpvc/?username=rmashadi&style=for-the-badge&color=0f3d22&labelColor=0d1117&label=views)
 
 </div>
 
-## Activity
+<br>
+
+## `~/about`
+
+```console
+mashan@kali:~$ cat profile.yml
+role:      Security Engineer
+focus:     [web & API, Android / mobile, OSINT]
+method:    [OWASP Top 10, MASVS / MASTG, CVSS 4.0]
+building:  small dependency-free tooling for pentesters
+learning:  Active Directory attack paths, cloud security
+open_to:   [OSINT tools, CTF challenges, security research]
+```
+
+<br>
+
+## `~/projects`
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/rmashadi?style=flat-square&logo=github&color=3FB950)
-![Public repos](https://img.shields.io/badge/dynamic/json?style=flat-square&color=3FB950&label=public%20repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Frmashadi)
-![routeroid stars](https://img.shields.io/github/stars/rmashadi/routeroid?style=flat-square&label=routeroid%20stars&color=3FB950)
-![Latest release](https://img.shields.io/github/v/tag/rmashadi/routeroid?style=flat-square&label=routeroid&color=3FB950)
+<a href="https://github.com/rmashadi/routeroid">
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=rmashadi&repo=routeroid&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950" alt="routeroid" />
+</a>
+
+<sub><b>routeroid</b> routes any Android app's HTTPS traffic to Burp Suite over USB, even for Flutter apps that ignore the system proxy, and finds the internal hosts by itself.</sub>
 
 </div>
 
-## Contact
+<br>
+
+## `~/stack`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rmashadi)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:handikawilwatikta@gmail.com)
+<img src="https://skillicons.dev/icons?i=python,bash,js,go,rust,docker,linux,git,kali,burpsuite&theme=dark" alt="stack" />
 
-<sub>All testing on authorized targets only.</sub>
+</div>
+
+<br>
+
+## `~/activity`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=rmashadi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&count_private=true" alt="stats" />
+<img height="170" src="https://streak-stats.demolab.com/?user=rmashadi&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950" alt="streak" />
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/rmashadi/rmashadi/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-rmashadi-0d1117?style=for-the-badge&logo=github&logoColor=3fb950)](https://github.com/rmashadi)
+[![Email](https://img.shields.io/badge/Email-contact-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:handikawilwatikta@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,50:0f3d22,100:0d1117&height=110&section=footer" alt="footer" width="100%" />
+
+<sub>authorized targets only</sub>
 
 </div>
