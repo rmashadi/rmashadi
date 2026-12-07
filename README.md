@@ -2,8 +2,8 @@
 
 # Mashan
 
-**Security Engineer · Indonesia**
-Application & mobile security, offensive tooling, and a bit of OSINT.
+**Security Engineer · Indonesia**<br>
+Application & mobile security, offensive tooling, and a bit of OSINT.<br><br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=3FB950&center=true&vCenter=true&width=560&lines=Finding+what+breaks+before+attackers+do;Web+%26+API+%7C+Android+%7C+OSINT;Building+small+tools+that+save+time" alt="tagline" />
 
@@ -48,12 +48,14 @@ automatic detection of internal hostnames, persistent proxy CA via Magisk. Pytho
 
 </div>
 
-## Stats
+## Activity
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=rmashadi&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmashadi&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages" />
+![Followers](https://img.shields.io/github/followers/rmashadi?style=flat-square&logo=github&color=3FB950)
+![Public repos](https://img.shields.io/badge/dynamic/json?style=flat-square&color=3FB950&label=public%20repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Frmashadi)
+![routeroid stars](https://img.shields.io/github/stars/rmashadi/routeroid?style=flat-square&label=routeroid%20stars&color=3FB950)
+![Latest release](https://img.shields.io/github/v/tag/rmashadi/routeroid?style=flat-square&label=routeroid&color=3FB950)
 
 </div>
 
